@@ -7477,11 +7477,12 @@
     "description": "Allanaron la Municipalidad de Mendiolaza Política Córdoba Verdad",
     "pub_date": "02/12/2026",
     "pub_date_raw": "2026-12-02T16:24:25",
-    "image": null,
+    "image": "/img/1ba1e855d4910894.jpg",
     "source_name": "Política Córdoba Verdad",
     "source_type": "google_news",
     "video_id": null,
-    "slug": "allanaron-la-municipalidad-de-mendiolaza-politica-cordoba-verdad"
+    "slug": "allanaron-la-municipalidad-de-mendiolaza-politica-cordoba-verdad",
+    "image_original": "https://politicacordobaverdad.com.ar/wp-content/uploads/2026/12/935783244_1869356584693918_5991621377744185387_n-1024x819.jpg"
   },
   "cordoba-detuvieron-a-dos-empleados-municipales-acusados-de-vender-licencias-de-conducir-truchas-diar": {
     "title": "Córdoba: detuvieron a dos empleados municipales acusados de vender licencias de conducir truchas - Diario El Norte - San Nicolás",
@@ -7514,10 +7515,24 @@
     "description": "Mendiolaza: el TSJ frenó la revocatoria contra Adela Arning y quedó en suspenso la consulta popular Cadena 3 Argentina",
     "pub_date": "19/11/2026",
     "pub_date_raw": "2026-11-19T08:00:00",
-    "image": null,
+    "image": "/img/9e028eba1ae921ba.jpg",
     "source_name": "Cadena 3 Argentina",
     "source_type": "google_news",
     "video_id": null,
-    "slug": "mendiolaza-el-tsj-freno-la-revocatoria-contra-adela-arning-y-quedo-en-suspenso-la-consulta-popular-c"
+    "slug": "mendiolaza-el-tsj-freno-la-revocatoria-contra-adela-arning-y-quedo-en-suspenso-la-consulta-popular-c",
+    "image_original": "https://images-tools.cadena3.com/tools/r/f0296187-edae-413e-8d51-a40348012f1f.jpg?width=1200&height=740"
+  },
+  "domicilios-fantasma-y-carnets-truchos-una-trama-de-mas-de-300-casos-sacude-mendiolaza": {
+    "title": "Domicilios fantasma y carnets truchos: una trama de más de 300 casos sacude Mendiolaza",
+    "link": "https://nexofm.com.ar/domicilios-fantasma-y-carnets-truchos-una-trama-de-mas-de-300-casos-sacude-mendiolaza/",
+    "description": "Dos empleados municipales fueron detenidos tras 24 allanamientos. La investigación se inició por una denuncia de la intendenta Adela Arning. La entrada Domicilios fantasma y carnets truchos: una trama de más de 300 casos sacude Mendiolaza se publicó primero en NEXO FM.",
+    "pub_date": "03/12/2026",
+    "pub_date_raw": "2026-12-03T16:14:15",
+    "image": "/img/fccdce2b84895e32.jpg",
+    "source_name": "Nexo FM",
+    "source_type": "rss",
+    "video_id": null,
+    "slug": "domicilios-fantasma-y-carnets-truchos-una-trama-de-mas-de-300-casos-sacude-mendiolaza",
+    "image_original": "https://nexofm.com.ar/wp-content/uploads/2026/12/licencias-conducir-mendiolaza.jpg"
   }
 }
