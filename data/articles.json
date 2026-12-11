@@ -7296,7 +7296,7 @@
     "link": "https://www.lavoz.com.ar/servicios/epec-cortes-luz-programados-cordoba-domingo-29-noviembre_0_QYz7Y4VXip.html",
     "description": "Atención. Epec: los cortes de luz programados en Córdoba para este domingo 29 de noviembre La Voz del Interior",
     "pub_date": "29/11/2026",
-    "pub_date_raw": "2026-11-29T00:25:09",
+    "pub_date_raw": "2026-11-29T08:00:00",
     "image": "/img/6806feb61cc15c5d.jpg",
     "source_name": "La Voz del Interior",
     "source_type": "google_news",
@@ -7686,5 +7686,18 @@
     "video_id": null,
     "slug": "mendiolaza-el-destino-serrano-donde-la-gastronomia-se-disfruta-sin-reloj-la-nacion",
     "image_original": "https://www.lanacion.com.ar/resizer/v2/mendiolaza-en-las-sierras-chicas-comenzo-a-JVLMWEIZBJHA3MNI2YCMDK7JMQ.jpg?auth=b9ebc2d07fc4c29035b6acd54d24d68e312704e40538db1feace056c578b63e4&amp;width=1200&amp;height=800&amp;quality=70&amp;smart=true"
+  },
+  "que-hacemos-hasta-el-14-de-diciembre-en-mendiolaza": {
+    "title": "Qué hacemos hasta el 14 de diciembre en Mendiolaza",
+    "link": "https://demendiolaza.com.ar/que-hacemos-hasta-el-14-de-diciembre-en-mendiolaza/",
+    "description": "Agenda cultural y vecinal La agenda cultural y vecinal de Mendiolaza se prepara para vivir los días previos a la Navidad con propuestas que combinan literatura, música, artesanías, ferias y actividades comunitarias. Entre las actividades destacadas habrá presentaciones de libros, encuentros musicales con jazz, bossa nova, flamenco y folklore, talleres para crear adornos navideños y ferias de emprendedores con opciones para encontrar regalos originales. También continúa la colecta solidaria de Bomberos Voluntarios para acompañar la recorrida de Papá Noel. Una invitación a participar, compartir y disfrutar de las propuestas culturales y comunitarias que ofrece la ciudad. Hasta el martes […] La entrada Qué hacemos hasta el 14 de diciembre en Mendiolaza se publicó primero en Información de Mendiolaza. Portal de noticias, radio y Directorio Comercial.",
+    "pub_date": "10/12/2026",
+    "pub_date_raw": "2026-12-10T14:16:00",
+    "image": "/img/1b7520d687b5c8ac.jpg",
+    "source_name": "De Mendiolaza",
+    "source_type": "rss",
+    "video_id": null,
+    "slug": "que-hacemos-hasta-el-14-de-diciembre-en-mendiolaza",
+    "image_original": "https://demendiolaza.com.ar/wp-content/uploads/2026/12/Que-hacemos-hasta-el-14-de-diciembre-en-Mendiolaza.jpg"
   }
 }
